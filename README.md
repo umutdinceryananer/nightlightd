@@ -11,10 +11,12 @@
 ```
 
 [![CI](https://github.com/umutdinceryananer/nightlightd/actions/workflows/ci.yml/badge.svg)](https://github.com/umutdinceryananer/nightlightd/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/umutdinceryananer/nightlightd)](https://github.com/umutdinceryananer/nightlightd/releases/latest)
+[![AUR](https://img.shields.io/aur/version/nightlightd)](https://aur.archlinux.org/packages/nightlightd)
 [![License: GPL-3.0-or-later](https://img.shields.io/badge/license-GPL--3.0--or--later-blue.svg)](LICENSE)
 [![Built With Ratatui](https://ratatui.rs/built-with-ratatui/badge.svg)](https://ratatui.rs/)
 
-> **Version 0.5.0.** The daemon provides timezone based location, a single instance D-Bus lock, gamma ramps over XRandR, eased transitions between targets, movable transition bands for dawn and dusk, set together or apart, reapplication on resume from suspend, a ramp it checks and repairs when something else clears it, and a `--status` readout. Three clients ship with it, a tray icon, a settings panel, and a terminal dashboard, both windows carrying the same five tabs and the same themes. A [release with `.deb` packages](https://github.com/umutdinceryananer/nightlightd/releases/latest) and an [AUR package](https://aur.archlinux.org/packages/nightlightd) are available. Young software, tested on one machine so far. Report what breaks.
+> **Version 0.5.0.** The daemon provides timezone based location, a single instance D-Bus lock, gamma ramps over XRandR, eased transitions between targets, movable transition bands for dawn and dusk, set together or apart, reapplication on resume from suspend, a ramp it checks and repairs when something else clears it, and a `--status` readout. Three clients ship with it, a tray icon, a settings panel, and a terminal dashboard, both windows carrying the same five tabs and the same themes. A [release with `.deb` packages](https://github.com/umutdinceryananer/nightlightd/releases/latest) and an [AUR package](https://aur.archlinux.org/packages/nightlightd) are available. Young software. Besides the author's Linux Mint with Xfce, users have reported it working on MX Linux ([#1](https://github.com/umutdinceryananer/nightlightd/issues/1)) and on an Xfce panel with the Moka icon theme ([#4](https://github.com/umutdinceryananer/nightlightd/issues/4)). Report what breaks.
 
 <p align="center">
   <img src="docs/screenshots/nightlight-tui.gif" alt="the terminal dashboard's demo reel: a compressed day warms the interface through sunset, the transition band is widened over the curve, the day is summarised, and the themes roll past" width="520">
